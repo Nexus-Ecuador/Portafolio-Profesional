@@ -1,100 +1,168 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portafolio - Ricardo Soledispa</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Portafolio profesional de Ricardo Soledispa: desarrollo de software, soluciones tecnológicas, redes y transformación digital en Playas, Ecuador.">
+  <title>Ricardo Soledispa | Portafolio profesional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="navbar">
-    <div class="nav-container">
-      <h1 class="logo">Soluciones Digitales Integrales</h1>
-      <ul class="nav-links">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#sobre">Sobre mí</a></li>
-        <li><a href="#habilidades">Habilidades</a></li>
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </div>
-  </header>
+<header class="site-header">
+  <nav class="nav container" aria-label="Navegación principal">
+    <a class="brand" href="#inicio">RS<span>.</span></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a class="nav-contact" href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
 
-  <section id="inicio" class="hero">
-    <div class="hero-text">
-      <h2>Hola, soy <span>Ricardo Soledispa</span></h2>
-      <p>Desarrollador Web • Soluciones digitales • Sistemas operativos</p>
-      <button class="btn" onclick="scrollToSection('contacto')">Contáctame</button>
+<main>
+  <section class="hero" id="inicio">
+    <div class="container hero-layout">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> Portafolio profesional · Playas, Ecuador</p>
+        <h1>Ricardo<br><span>Soledispa.</span></h1>
+        <h2>Desarrollo de software & soluciones tecnológicas</h2>
+        <p class="hero-description">Convierto necesidades operativas en oportunidades de mejora mediante tecnología, organización de datos y soluciones digitales. Mi objetivo es crecer como desarrollador de software y aportar al desarrollo tecnológico de mi comunidad.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#proyectos">Conocer mis proyectos <span>↗</span></a>
+          <a class="button button-ghost" href="#contacto">Contactarme</a>
+        </div>
+        <div class="hero-meta"><span>General Villamil Playas, Ecuador</span><span class="meta-dot"></span><span>Estudiante de TI</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame"><img src="assets/perfil.jpg" alt="Fotografía de Ricardo Soledispa"></div>
+        <div class="photo-caption"><span class="caption-mark"></span><div><strong>Tecnología con propósito</strong><small>Aprender · Construir · Mejorar</small></div></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      </div>
     </div>
-
-    <div class="hero-photo">
-      <img src="assets/perfil.jpg" class="perfil" />
-    </div>
+    <div class="hero-bottom container"><span>01 — PERFIL</span><span>Soluciones útiles para necesidades reales</span></div>
   </section>
 
-  <section id="sobre" class="section">
-    <h2 class="section-title">Sobre mí</h2>
-    <div class="sobre-grid">
-      <p>
-        Soy un desarrollador web en crecimiento con experiencia en creación de sitios web,
-        aplicaciones AppSheet, plataformas complementarias y soluciones tecnológicas aplicadas al entorno laboral.
-        También poseo experiencia en logística, inventarios, gestión de bodega y automatización de procesos.
-      </p>
-      <img class="sobre-img" src="assets/sobre.jpg" />
-    </div>
-  </section>
-
-  <section id="habilidades" class="section">
-    <h2 class="section-title">Habilidades Profesionales</h2>
-    <div class="skills-grid">
-      <div class="skill-card">HTML, CSS y JavaScript</div>
-      <div class="skill-card">Diseño Web Moderno</div>
-      <div class="skill-card">AppSheet</div>
-      <div class="skill-card">Excel Intermedio</div>
-      <div class="skill-card">Logística e Inventarios</div>
-      <div class="skill-card">Gestión de Bodegas</div>
-      <div class="skill-card">Automatización</div>
-      <div class="skill-card">Trabajo en Equipo</div>
-    </div>
-  </section>
-
-  <section id="proyectos" class="section">
-    <h2 class="section-title">Proyectos</h2>
-    <div class="projects-grid">
-      <div class="project-card">
-        <img src="assets/proyecto1.jpg" />
-        <h3>Portafolio Profesional</h3>
-        <p>Página web personal moderna y responsiva.</p>
-      </div>
-      <div class="project-card">
-        <img src="assets/proyecto2.jpg" />
-        <h3>Plataforma Complementaria</h3>
-        <p>Desarrollo de módulos adicionales para sistemas web.</p>
-      </div>
-      <div class="project-card">
-        <img src="assets/proyecto3.jpg" />
-        <h3>Apps en AppSheet</h3>
-        <p>Aplicaciones para control de inventarios y procesos.</p>
-      </div>
-      <div class="project-card">
-        <img src="assets/proyecto4.jpg" />
-        <h3>Sistemas Internos</h3>
-        <p>Automatización y gestión digital de bodegas.</p>
+  <section class="section about-section" id="sobre-mi">
+    <div class="container">
+      <div class="section-heading"><p class="eyebrow">01 / Sobre mí</p><h2>Me interesa resolver<br><span>problemas reales.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="large-copy">Soy estudiante de Tecnologías de la Información y profesional en formación, con experiencia en operaciones de telecomunicaciones, soporte técnico, control de inventarios y mejora de procesos.</p>
+          <p>Me motiva identificar necesidades y buscar soluciones tecnológicas que ayuden a las empresas e instituciones a trabajar de manera más ordenada, eficiente y segura. Mi principal objetivo profesional es consolidarme como desarrollador de software.</p>
+          <p>Vivo en General Villamil Playas y considero que el cantón tiene oportunidades importantes para avanzar en digitalización, seguridad tecnológica y modernización de los servicios que recibe la ciudadanía.</p>
+          <div class="quote-line">“La tecnología tiene valor cuando mejora la vida y el trabajo de las personas.”</div>
+        </div>
+        <aside class="profile-panel">
+          <div class="panel-top"><span>PERFIL</span><span class="panel-number">RS / 01</span></div>
+          <dl>
+            <div><dt>Ubicación</dt><dd>Playas, Guayas, Ecuador</dd></div>
+            <div><dt>Formación</dt><dd>Tecnologías de la Información · UTM</dd></div>
+            <div><dt>Enfoque principal</dt><dd>Desarrollo de software</dd></div>
+            <div><dt>Intereses</dt><dd>Digitalización, datos, redes y seguridad</dd></div>
+          </dl>
+          <div class="panel-footer"><span class="status-dot"></span> En constante aprendizaje</div>
+        </aside>
       </div>
     </div>
   </section>
 
-  <section id="contacto" class="section contacto">
-    <h2 class="section-title">Contacto</h2>
-    <p><strong>Correo:</strong> rsoledispa1864@utm.edu.ec</p>
-    <button class="mail-btn" onclick="window.open('mailto:rsoledispa1864@utm.edu.ec')">Enviar correo</button>
-    <p><strong>Teléfono:</strong> 0984961965</p>
+  <section class="section experience-section" id="experiencia">
+    <div class="container">
+      <div class="section-heading"><p class="eyebrow">02 / Trayectoria</p><h2>Experiencia que conecta<br><span>operación y tecnología.</span></h2></div>
+      <div class="experience-list">
+        <article class="experience-item">
+          <div class="experience-date">Experiencia laboral<br><span>Hasta octubre de 2026</span></div>
+          <div class="experience-content"><h3>TV Pacífico <span>· Telecomunicaciones</span></h3><p class="role">Analista NOC / experiencia en bodega</p><p>Seguimiento y soporte de incidencias de red y servicios, revisión de alertas de monitoreo, coordinación operativa, elaboración de reportes y apoyo en diagnóstico de novedades. En funciones de bodega, control de inventario, registro de movimientos y revisión de equipos para su reutilización o baja.</p><div class="tags"><span>NOC</span><span>Soporte técnico</span><span>Inventario TI</span><span>Reportes</span></div></div>
+        </article>
+        <article class="experience-item">
+          <div class="experience-date">Formación académica<br><span>En curso</span></div>
+          <div class="experience-content"><h3>Universidad Técnica de Manabí</h3><p class="role">Tecnologías de la Información</p><p>Formación en áreas de tecnología, redes, sistemas, bases de datos y desarrollo. Complemento el aprendizaje académico con investigación y práctica en proyectos propios.</p></div>
+        </article>
+        <article class="experience-item">
+          <div class="experience-date">Educación previa</div>
+          <div class="experience-content"><h3>Colegio Nacional Olmedo</h3><p class="role">Educación secundaria</p><p>Estudios de bachillerato.</p><h3 class="school-subtitle">Escuela Tiburcio Macías</h3><p class="role">Educación primaria</p></div>
+        </article>
+      </div>
+    </div>
   </section>
 
-  <footer>
-    © 2025 Ricardo Soledispa — Portafolio Profesional
-  </footer>
+  <section class="section projects-section" id="proyectos">
+    <div class="container">
+      <div class="section-heading heading-row"><div><p class="eyebrow">03 / Proyectos</p><h2>Ideas convertidas en<br><span>soluciones digitales.</span></h2></div><p class="heading-note">Proyectos propios, desarrollos aplicados y propuestas que reflejan mis intereses profesionales.</p></div>
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <div class="project-image"><img src="assets/proyecto2.jpg" alt="Interfaz de una plataforma digital"><span class="project-index">01</span></div>
+          <div class="project-body"><div class="project-type">Sistema web · Proyecto propio</div><h3>COBRA — Gestión de cobranzas</h3><p>Aplicación web orientada a apoyar la gestión de facturación y cobranza, organizar información de clientes y facilitar procesos operativos.</p><div class="tags"><span>Aplicación web</span><span>Gestión comercial</span><span>Base de datos</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image"><img src="assets/proyecto5.jpg" alt="Instalación de almacenamiento e inventario"><span class="project-index">02</span></div>
+          <div class="project-body"><div class="project-type">Gestión de activos · En planificación</div><h3>Control de equipos y mantenimiento TI</h3><p>Propuesta para registrar equipos, usuarios asignados, características, mantenimientos, repuestos e historial de incidencias.</p><div class="tags"><span>Inventario</span><span>Mantenimiento</span><span>Trazabilidad</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image"><img src="assets/proyecto4.jpg" alt="Aplicación móvil para gestión"><span class="project-index">03</span></div>
+          <div class="project-body"><div class="project-type">Aplicación de gestión · En desarrollo</div><h3>EL CARIBE — Ventas e inventario</h3><p>Diseño de una herramienta para registrar ventas, controlar caja y administrar existencias de un emprendimiento de alimentos mediante AppSheet y Google Sheets.</p><div class="tags"><span>AppSheet</span><span>Google Sheets</span><span>Inventario</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image"><img src="assets/proyecto3.jpg" alt="Equipo colaborando en una solución tecnológica"><span class="project-index">04</span></div>
+          <div class="project-body"><div class="project-type">Iniciativa empresarial</div><h3>NEXUS — Servicios tecnológicos</h3><p>Iniciativa para conectar clientes con profesionales y coordinar servicios de tecnología, seguridad, mantenimiento y digitalización con enfoque en calidad y garantía.</p><div class="tags"><span>Emprendimiento</span><span>Servicios</span><span>Digitalización</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image"><img src="assets/proyecto1.jpg" alt="Desarrollo y trabajo tecnológico"><span class="project-index">05</span></div>
+          <div class="project-body"><div class="project-type">Propuesta tecnológica</div><h3>Sistema Inteligente de Gestión de Recursos</h3><p>Propuesta para apoyar la gestión de servicios públicos con registros, solicitudes, inspecciones, geolocalización y seguimiento de incidencias.</p><div class="tags"><span>Gestión pública</span><span>Geolocalización</span><span>Servicios</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image project-abstract"><div class="abstract-symbol">N8N<span>+</span>AI</div><span class="project-index">06</span></div>
+          <div class="project-body"><div class="project-type">Integración tecnológica · Experiencia aplicada</div><h3>Automatización de consultas comerciales</h3><p>Integración de módulos de validación de cobertura e información comercial en flujos de atención automatizada, con trabajo de pruebas e integración.</p><div class="tags"><span>n8n</span><span>Integraciones</span><span>Automatización</span></div></div>
+        </article>
+      </div>
+      <p class="confidential-note">Los proyectos se presentan de forma descriptiva. No se publican credenciales, datos personales de clientes ni información interna de organizaciones.</p>
+    </div>
+  </section>
 
-  <script src="js/script.js"></script>
+  <section class="section skills-section" id="habilidades">
+    <div class="container">
+      <div class="section-heading"><p class="eyebrow">04 / Capacidades</p><h2>Herramientas y áreas<br><span>en las que trabajo.</span></h2></div>
+      <div class="skills-layout">
+        <div class="skill-group"><span class="skill-number">01</span><div><h3>Desarrollo y sistemas</h3><p>HTML, CSS, JavaScript, desarrollo web, levantamiento de requerimientos y construcción de herramientas de gestión.</p></div></div>
+        <div class="skill-group"><span class="skill-number">02</span><div><h3>Datos y plataformas</h3><p>Google Sheets, AppSheet, PostgreSQL, Excel y organización de información para procesos empresariales.</p></div></div>
+        <div class="skill-group"><span class="skill-number">03</span><div><h3>Redes e infraestructura</h3><p>Monitoreo, soporte NOC, diagnóstico inicial de incidencias, conceptos de fibra óptica y revisión de equipos.</p></div></div>
+        <div class="skill-group"><span class="skill-number">04</span><div><h3>Automatización</h3><p>n8n e integración de servicios para automatizar consultas y tareas operativas.</p></div></div>
+        <div class="skill-group"><span class="skill-number">05</span><div><h3>Gestión operativa</h3><p>Control de inventarios, documentación, elaboración de reportes, seguimiento y mejora de procesos.</p></div></div>
+        <div class="skill-group"><span class="skill-number">06</span><div><h3>Aprendizaje continuo</h3><p>Investigación técnica y práctica progresiva en nuevas herramientas y tecnologías de desarrollo.</p></div></div>
+      </div>
+      <p class="skills-disclaimer">Las tecnologías indicadas representan herramientas utilizadas o estudiadas; el nivel de dominio varía según cada área.</p>
+    </div>
+  </section>
+
+  <section class="section vision-section">
+    <div class="container vision-box">
+      <p class="eyebrow">05 / Visión profesional</p>
+      <h2>Quiero aportar al futuro tecnológico de <span>Playas.</span></h2>
+      <p>Creo que General Villamil Playas puede aprovechar mejor la tecnología para fortalecer la seguridad, modernizar la gestión de servicios públicos y facilitar la atención a ciudadanos y negocios. Mi meta es desarrollar un perfil y un portafolio de soluciones que me permitan contribuir a ese propósito, mientras consolido mi camino como desarrollador de software y emprendedor.</p>
+      <a class="text-link" href="#contacto">Conversemos sobre una idea <span>↗</span></a>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contacto">
+    <div class="container contact-layout">
+      <div><p class="eyebrow">06 / Contacto</p><h2>Construyamos algo<br><span>que aporte valor.</span></h2><p class="contact-intro">Estoy abierto a oportunidades profesionales, colaboraciones y proyectos tecnológicos que busquen resolver necesidades reales.</p></div>
+      <div class="contact-card">
+        <div class="contact-row"><span>Correo electrónico</span><a href="mailto:rsoledispa1864@utm.edu.ec">rsoledispa1864@utm.edu.ec ↗</a></div>
+        <div class="contact-row"><span>Teléfono</span><a href="tel:+593984961965">+593 98 496 1965 ↗</a></div>
+        <div class="contact-row"><span>Ubicación</span><p>General Villamil Playas, Ecuador</p></div>
+        <div class="contact-row"><span>GitHub</span><a href="https://github.com/" target="_blank" rel="noopener">Añadir perfil de GitHub ↗</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="container footer-content"><a class="brand" href="#inicio">RS<span>.</span></a><p>© <span id="year"></span> Ricardo Soledispa. Portafolio profesional.</p><a href="#inicio">Volver arriba ↑</a></div></footer>
+<script src="js/script.js"></script>
 </body>
 </html>
